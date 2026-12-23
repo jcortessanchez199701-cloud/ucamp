@@ -3,65 +3,51 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>This is the one with CSS</title>
-	<link rel="stylesheet" href="css/Styles.css">
+	<title>Google</title>
+	<link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
-	<div class="container">
+
+	<body>
 		<header>
-			<h1>Learning CSS with good practices</h1>
+			<nav>
+				<ul class="nav-list">
+					<li><a href="#">About</a></li>
+					<li><a href="#">Store</a></li>
+					<li class="push-right"><a href="#">Gmail</a></li>
+					<li><a href="#">Images</a></li>
+					<li><a href="#">Apps</a></li>
+					<li><a href="#"><img src="personal-image.png" alt="Account Image" class="avatar"></a></li>
+				</ul>
+			</nav>
 		</header>
-		<nav> 
-			<ul>
-			<li>
-				<a href="index.html">Home</a>
-			</li>
-			<li>
-				<a href="#">About</a>
-			</li>
-			<li>
-				<a href="#">Contact</a>
-			</li>
-			<li>	
-				<a href="#">Blog</a>
-			</li>
-			</ul>
-		</nav>
 
-		<div class="clearfix"></div>
-
-		<section id="content">
-			<article class="article">
-				<h2>Post Title</h2>
-				<p>This is the content of the post.</p>
-			</article>
-			<article class="article">
-				<h2>Post Title</h2>
-				<p>This is the content of the post.</p>
-			</article>
-			<article class="article">
-				<h2>Post Title</h2>
-				<p>This is the content of the page.</p>
-			</article>
-		</section>
-
-		<aside>
-			<h2>Sidebar</h2>
-			<form>
-				<input type="text" placeholder="Search...">
-				<input type="submit" value="Search">
-			</form>
-		</aside>
-
-	<div class="clearfix"></div>
+		<h1>Google</h1>
+		<form action="https://www.google.com/search" method="get">
+		<button type="button" class="icon-btn">+</button>
+		<input type="text" name="q" placeholder="search">
+		<button type="button" class="icon-btn"><img src="microphone.png" alt="Search by voice"></button>
+		<button type="submit" class="icon-btn"><img src="search.jpg" alt="search"></button>
+		</form>
 
 		<footer>
-			Made with ❤️ by JC.
+			<nav>
+				<ul class="nav-list">
+					<li><a href="#">Advertising</a></li>
+					<li><a href="#">Business</a></li>
+					<li><a href="#">How Search Works</a></li>
+					<li><a href="#">Build amazing things with Google AI</a></li>
+					<li><a href="#">Privacy</a></li>
+					<li><a href="#">Terms</a></li>
+				</ul>
+			</nav>
 		</footer>
+	
+	
 
-	</div>
+
+	</body>
+	
 
 
 
-</body>
 </html>
